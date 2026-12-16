@@ -153,8 +153,7 @@ print(men_stepped_on_the_moon)
 
 
 ## Output
-<img width="657" height="147" alt="image" src="https://github.com/user-attachments/assets/2ea4742f-0917-4caf-a139-a238ef7097b0" />
-
+<img width="360" height="100" alt="image" src="https://github.com/user-attachments/assets/f3297d3f-3fef-4e0f-878c-8d1b63b6f624" />
 
 
 ## Result
